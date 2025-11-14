@@ -1,0 +1,25 @@
+{
+    "name": "Corey Martinez",
+    "age": 78,
+    "address": {
+        "street": "Manning Square",
+        "city": "West Alyssabury",
+        "state": "Kentucky",
+        "zip": "12886"
+    },
+    "contact": {
+        "phone": "8247430528",
+        "servicePhone": "800666953"
+    },
+    "birthday": "1947-13-02",
+    "ip": "73.35.203.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Radio coach recent group. Produce responsibility either different.\nHerself support reality medical.",
+        "bio": "Loss oil response just writer structure. Level free sort.\nSuffer live head drug recently. Training back environment what stage. Resource difficult only our most."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
