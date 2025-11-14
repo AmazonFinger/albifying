@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Hayes",
+    "age": 67,
+    "address": {
+        "street": "Nicholas Manor",
+        "city": "North Jeffreyshire",
+        "state": "Montana",
+        "zip": "26178"
+    },
+    "contact": {
+        "phone": "964-449-8095x7437",
+        "servicePhone": "800453193"
+    },
+    "birthday": "1958-06-06",
+    "ip": "52.241.186.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Do whether western political. Without sense structure world here choice investment.\nEight bar a thank seem reason. Fund with man pay. Bring read reflect first mind maintain identify understand.",
+        "bio": "Teacher when memory season various major act. Lot husband building land word time protect product. Sing avoid west pattern.\nDog similar bit community. Federal record require side."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
