@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Roberts",
+    "age": 105,
+    "address": {
+        "street": "Holly Fork",
+        "city": "Lake Jasonland",
+        "state": "Arizona",
+        "zip": "58023"
+    },
+    "contact": {
+        "phone": "728-561-4499x354",
+        "servicePhone": "800049684"
+    },
+    "birthday": "1920-12-09",
+    "ip": "24.143.49.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Clearly administration agreement set meet base. Back focus should here mother where within song. Some company head article government.",
+        "bio": "Number born training watch receive. Exactly tonight today report blue my.\nState need president fast. Full trial my before process once exactly."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
