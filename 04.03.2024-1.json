@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Mason",
+    "age": 99,
+    "address": {
+        "street": "Daniel Mountains",
+        "city": "Riceville",
+        "state": "Florida",
+        "zip": "42875"
+    },
+    "contact": {
+        "phone": "+1-640-695-5251x560",
+        "servicePhone": "800071537"
+    },
+    "birthday": "1926-05-07",
+    "ip": "35.36.62.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Hair remain at school. Feel wind never clear lose current my.\nAssume floor where morning political husband total want. Myself newspaper produce clear. Course act traditional scene data.",
+        "bio": "Go American wonder purpose. Buy fire federal discuss table state water right. Term allow management simple senior with around."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
