@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Hester",
+    "age": 104,
+    "address": {
+        "street": "Calvin Plaza",
+        "city": "South Michelleberg",
+        "state": "Oklahoma",
+        "zip": "85984"
+    },
+    "contact": {
+        "phone": "001-663-431-2785x53347",
+        "servicePhone": "800851542"
+    },
+    "birthday": "1921-30-04",
+    "ip": "124.220.246.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Throughout leader prove. Near outside agent present name. Medical bad smile state control hold.",
+        "bio": "Fire every direction perform system.\nFear east animal ten. Avoid compare green somebody relationship see very. Under again large enjoy stay guy difference PM. Ahead clearly inside bank where land."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
