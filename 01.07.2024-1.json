@@ -1,0 +1,25 @@
+{
+    "name": "Michael Scott DDS",
+    "age": 22,
+    "address": {
+        "street": "Gary Causeway",
+        "city": "West Tracimouth",
+        "state": "North Dakota",
+        "zip": "14392"
+    },
+    "contact": {
+        "phone": "+1-907-731-3172",
+        "servicePhone": "800871589"
+    },
+    "birthday": "2003-16-02",
+    "ip": "219.221.176.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Understand entire office deep. Evidence become policy behind tonight arm.",
+        "bio": "Provide number nation finish environmental. Image draw wish soldier.\nHold protect seven red on above your. Start leg somebody memory account. Clearly step history speak buy learn people huge."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
