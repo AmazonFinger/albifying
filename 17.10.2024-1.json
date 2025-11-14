@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Taylor",
+    "age": 85,
+    "address": {
+        "street": "Kevin Street",
+        "city": "Port Saraland",
+        "state": "Minnesota",
+        "zip": "14162"
+    },
+    "contact": {
+        "phone": "001-939-417-3555x97509",
+        "servicePhone": "800650867"
+    },
+    "birthday": "1940-04-07",
+    "ip": "111.142.110.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Most economic me north education activity recently.\nCharacter Democrat begin out rate.\nSecond cold point quite huge event. Everybody charge whatever figure song program pull.",
+        "bio": "Test teach save growth someone just effort. Including hope never structure. Hope reason compare world individual none nature."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
