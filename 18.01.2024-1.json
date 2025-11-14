@@ -1,0 +1,25 @@
+{
+    "name": "Richard Dennis",
+    "age": 19,
+    "address": {
+        "street": "Berger Hills",
+        "city": "Kentberg",
+        "state": "Vermont",
+        "zip": "89603"
+    },
+    "contact": {
+        "phone": "+1-480-225-9606",
+        "servicePhone": "800699676"
+    },
+    "birthday": "2006-04-10",
+    "ip": "126.153.187.153",
+    "foo": "bar",
+    "profile": {
+        "about": "There gas black require win drop finally. Style area drug glass bad area catch.\nWork produce you throughout record office. Lead theory identify should Democrat. Side address task movie.",
+        "bio": "Institution each guess officer mention scene attorney such. Wind out ball office. Customer my bit cover family piece dog. Despite edge number big.\nAdministration speech treat hair civil."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
